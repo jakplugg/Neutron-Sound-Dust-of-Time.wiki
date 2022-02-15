@@ -15,6 +15,6 @@ envelopes have a sub-page per segment which is reached by pressing the right enc
 left and right screen buttons will show a small triangle on the screen if they do something.
 
 click pots/pot buttons:
-the potentiometers have a related button (or are clickable) to adjust their settings. they are single pages for the oscillator parameters, scan control, and macro control.
+the potentiometers have a related button (or are clickable) to adjust their settings. they are single pages for the oscillator parameters, scan control, and macro control. when you are in one of these pages and press "mod" it will attempt to take you directly to the page for the selected modulator. (does not always work)
 
 shift shortcuts. holding the sys button will show some shift options. you can bypass the output VCA, MIDI panic, quick save, change oscilloscope display, and toggle blind mode.
