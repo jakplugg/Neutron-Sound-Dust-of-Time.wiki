@@ -1,7 +1,7 @@
 This is quite a complex module, there will be menu diving, but top levels are reached by buttons, which should make things easier once you become familiar.
 
 The scan control:
-This is important to remember, the scan control is also part of the navigation. for example when on the "osc" page scan will switch between the oscillators as well as fading between them. on the FX and Hz sections there is also a central region which adjusts global settings. there is an icon at the bottom center of these screens indicating which side is being edited.
+This is important to remember, the scan control is also part of the navigation on the OSC, FX, and Hz sections. for example when on the "osc" page scan will switch between the oscillators as well as fading between them. on the FX and Hz sections there is also a central region which adjusts global settings. there is an icon at the bottom center of these screens indicating which side is being edited.
 
 sections are reached by pressing the relevant button.
 
