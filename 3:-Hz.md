@@ -11,7 +11,7 @@ screen buttons set octave.
 oscillator tuning is "on top" of the global setting, if you had it set to +1 octave in global, and +1 on oscillator 1, then osc 1 will be up 2 octaves and oscillator 2 will be up 1 octave.  
 
 Modulation/bender/glide:  
-On the oscillator screens, you can modulate the left and right oscillator channels frequency independently, the amounts can be cents, semitones, or octaves depending on setting, and indicated like "10c" (10 cents) "4s" (4 semitones) "2o" (2 octaves). the up and down amounts are independent.   
+On the oscillator screens, you can modulate the left and right oscillator channels frequency independently, the amounts can be cents, semitones, or octaves depending on setting, and indicated like "10c" (10 cents) "4s" (4 semitones) "2o" (2 octaves). the up and down amounts are independent. This modulation is at audio rate, so it can be used for FM.  
 
 On the global screen you can find the glide amount and the bender amount. glide can be different for the 2 oscillators, but they both share glide modulation. modulation should have the amount set to the maximum, and have "max" modulator rather than "off" to work normally. the "k" on the right screen button turns on keyed glide (only works with MIDI).  
 
