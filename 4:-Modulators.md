@@ -13,7 +13,7 @@ These are the most complex modulators, but the envelope has a great influence on
 
 Left screen button selects the envelope mode.  
 With gate, you get Lag, Attack, Hold, Decay, Sustain, and release stages.  
-With trig, you het Lag, Attack, Hold, Decay stages.  
+With trig, you get Lag, Attack, Hold, and Decay stages.  
 Stage is selected with the left encoder, the time or level value is adjusted with the right encoder.  
 (beyond the release stage there is another "stage" that lets you adjust repeats 0-30 or infinite.)
 
