@@ -1,7 +1,7 @@
 The FX are simple "effects" that can be added to each oscillator, and also the output of the scan/mix.
 when the scan control is left, it will edit oscillator 1, when it is in the middle, it edits "global" which is the output of scan, and to the right edits oscillator 2.
 
-only one FX can be running per slot, they are selected by pressing the left encoder.
+only one FX can be running per slot, they are selected by pressing the left encoder.  
 
 note: control settings are shared between FX, so if you set one up a certain way, then switch to another, it will have the same settings as the first one. When you adjust it, then change your mind and go back, the old FX will also be changed from how you originally set it. 
 
@@ -9,7 +9,7 @@ note: control settings are shared between FX, so if you set one up a certain way
 This is just a pass through.
 
 ### ZPM: 
-This modulates the level, but the modulator is sampled on zero crossings of the signal.
+This modulates the level, but the modulator is only sampled on zero crossings of the signal.
 
 ### Amp: 
 This is an amplifier with soft clipping. can be useful for oscillators that get quiet.
