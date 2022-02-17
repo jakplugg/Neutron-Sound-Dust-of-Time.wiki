@@ -5,38 +5,38 @@ only one FX can be running per slot, they are selected by pressing the left enco
 
 note: control settings are shared between FX, so if you set one up a certain way, then switch to another, it will have the same settings as the first one. When you adjust it, then change your mind and go back, the old FX will also be changed from how you originally set it. 
 
-# None: 
+### None: 
 This is just a pass through.
 
-# ZPM: 
+### ZPM: 
 This modulates the level, but the modulator is sampled on zero crossings of the signal.
 
-# Amp: 
+### Amp: 
 This is an amplifier with soft clipping. can be useful for oscillators that get quiet.
 
-# Morpork: 
+### Morpork: 
 This is a kind of distortion.
 
-# Xover: 
+### Xover: 
 Crossover distortion, the crossover level can be adjusted, and the level is compensated.
 
-# Fold: 
+### Fold: 
 A "sine" wavefolder using a polynomial sine emulation.
 
-# ASYM: 
+### ASYM: 
 adds asymmetry.
 
-# WTF: 
+### WTF: 
 This was an experiment i decided to keep, for now.
 
-# SampRt: 
+### SampRt: 
 you can modulate the sample rate and adjust the bit depth.
 
-# Reso: 
+### Reso: 
 This is a short delay, you can modulate the delay length. pressing the right screen button toggles pitch follow.
 
-# Filter: 
+### Filter: 
 This is a rather mediocre filter, you can crossfade between LP, BP, and HP, frequency can be modulated.
 
-# Phaser: 
+### Phaser: 
 This is a 6 stage phaser using all-pass filters. instead of the usual LFO controlling a phaser, you can use any of the modulators, the delay length of all the allpass filters can be adjusted with "tube" high settings get you more of a comb filter.
