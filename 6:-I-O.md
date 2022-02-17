@@ -2,7 +2,7 @@
 This section is for parameters related to inputs and outputs.  
 
 ### OUT: 
-This lets you adjust Output VCA control (a limited subset of the mod sources), sub oscillator mix, sub modulation, Velocity minimum, amd output routing. (you can change the order of output VCA, global FX, and SUB mix-in)
+This lets you adjust Output VCA control (a limited subset of the mod sources), sub oscillator mix, sub modulation, Velocity minimum, and output routing. (you can change the order of output VCA, global FX, and SUB mix-in)
 
 ### Stereo: 
 this lets you add additional differentiation between the left and right outputs.  
