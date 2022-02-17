@@ -1,4 +1,4 @@
-#I/O. 
+# I/O.  
 This section lets you adjust a few different parameters related to inputs and outputs.  
 
 ### OUT: 
