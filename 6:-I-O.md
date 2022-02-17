@@ -1,9 +1,11 @@
 #I/O. 
 This section lets you adjust a few different parameters related to inputs and outputs.  
 
-### OUT: This lets you adjust Output VCA control (a limited subset of the mod sources), sub oscillator mix, sub modulation, Velocity minimum, amd output routing. (you can change the order of output VCA, global FX, and SUB mix-in)
+### OUT: 
+This lets you adjust Output VCA control (a limited subset of the mod sources), sub oscillator mix, sub modulation, Velocity minimum, amd output routing. (you can change the order of output VCA, global FX, and SUB mix-in)
 
-### Stereo: this lets you add additional differentiation to the stereo sides.
+### Stereo: 
+this lets you add additional differentiation between the left and right outputs.  
 left button.  
 none: nothing. 
 Detune: the modulation adjusts the detuning between the left and right. 
