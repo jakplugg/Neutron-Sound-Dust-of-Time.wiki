@@ -33,10 +33,10 @@ This was an experiment i decided to keep, for now.
 you can modulate the sample rate and adjust the bit depth.
 
 ### Reso: 
-This is a short delay, you can modulate the delay length. pressing the right screen button toggles pitch follow.
+This is a short delay, you can modulate the delay length. pressing the right screen button toggles pitch follow. feedback and damping can be adjusted (damping is a 1 pole low pass filter in the feedback loop).  
 
 ### Filter: 
-This is a rather mediocre filter, you can crossfade between LP, BP, and HP, frequency can be modulated.
+This is a rather mediocre filter, you can crossfade between LP, BP, and HP, frequency can be modulated. resonance can be adjusted. 
 
 ### Phaser: 
 This is a 6 stage phaser using all-pass filters. instead of the usual LFO controlling a phaser, you can use any of the modulators, the delay length of all the allpass filters can be adjusted with "tube" high settings get you more of a comb filter.
