@@ -1,4 +1,5 @@
-This section contains pages for load/save patches, overview, config, as well as some troubleshooting pages.
+# SYS
+System and Configuration.
 
 ### load/save.  
 will let you load a patch or name and save a patch to the SD card. Naming is done similar to an old video game. it can only use capital letters and some characters. it will warn you if the filename exists.
