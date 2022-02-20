@@ -1,4 +1,8 @@
-Welcome to the Neutron-Sound-Dust-of-Time wiki!   
-note: This is for 0.9.9B so there might be some added features compared to earlier firmwares.  
+Welcome to the Neutron-Sound-Dust-of-Time wiki!  
+current version:  **0.9.9.C **   
+
+note: there might be changes from the version on your module. unless you have a really ancient version, the version shows on the screen when you press a pot button.  
+
+It has happened that I forgot to update the version number and it shows the previous version to the one you downloaded. in that case, trust the filename over the reported version number. the filename is created when the firmware is compiled and not edited.  
 
 ![Dust of Time eurorack module](https://github.com/jakplugg/Neutron-Sound-Dust-of-Time/raw/master/dot1.jpg)
