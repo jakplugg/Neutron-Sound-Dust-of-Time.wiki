@@ -1,5 +1,5 @@
 Welcome to the Neutron-Sound-Dust-of-Time wiki!  
-current version:  **0.9.9.C **   
+current version:  **0.9.9C**   
 
 note: there might be changes from the version on your module. unless you have a really ancient version, the version shows on the screen when you press a pot button.  
 
